@@ -1,0 +1,6 @@
+_site/
+.DS_Store
+
+# Claude related files
+.claude/*
+CLAUDE.md
